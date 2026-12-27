@@ -16,5 +16,13 @@
         "dotenv": "^16.4.5",
         "prettier": "^3.2.5",
         "ts-node": "^10.9.2"
+    },
+    "overrides": {
+        "@redocly/cli": {
+            "semver": "^7.8.6"
+        },
+        "@redocly/respect-core": {
+            "@faker-js/faker": "^10.5.0"
+        }
     }
 }
